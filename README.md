@@ -14,7 +14,7 @@
   <a href="https://carolinemonteiro320-png.github.io/Portif-lio-/" target="_blank">
     <img src="https://img.shields.io/badge/PORTF%C3%93LIO-EC4899?style=for-the-badge&logo=githubpages&logoColor=white" />
   </a>
-  <a href="[[https://www.linkedin.com/in/seu-usuario/]](https://www.linkedin.com/in/caroline-monteiro-95b30b266/)" target="_blank">
+  <a href="[[[https://www.linkedin.com/in/seu-usuario/]](https://www.linkedin.com/in/caroline-monteiro-95b30b266/)](https://www.linkedin.com/in/caroline-monteiro-95b30b266/)" target="_blank">
     <img src="https://img.shields.io/badge/LINKEDIN-F472B6?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="mailto:carolinemonteiro320@gmail.com">
